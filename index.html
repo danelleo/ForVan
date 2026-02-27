@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Be My Valentine?</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #ff3366;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            margin: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .yes-btn {
+            background-color: #ff4d88;
+            color: white;
+        }
+
+        .no-btn {
+            background-color: gray;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Will You Be My Valentine? ❤️</h1>
+
+    <button class="yes-btn" onclick="goToYes()">Yes 💖</button>
+    <button class="no-btn" onclick="alert('Oh nooo 😢 Try clicking Yes!')">No</button>
+
+    <script>
+        function goToYes() {
+            window.location.href = "yes.html";
+        }
+    </script>
+
+</body>
+</html>
